@@ -1,9 +1,12 @@
 # Support
 
-For help and questions:
+For help with the AristoByteUI ecosystem:
 
-- GitHub Discussions: https://github.com/aristobyte-ui/aristobyte-ui/discussions
-- Docs: https://ui.aristobyte.com
-- Product overview: https://www.youtube.com/watch?v=aKAhw2RkZfA
+- Start with the README and documentation in the relevant [repository or organization](https://github.com/aristobyte-ui).
+- Use that repository's Issues for reproducible bugs and feature requests. If Discussions is enabled, use it for usage questions and feedback.
+- For account, access, or general support, contact **support@aristobyte.com**.
+- For UI library usage, see [AristoByteUI documentation](https://ui.aristobyte.com).
 
-Security issues should follow `SECURITY.md`.
+Include the repository name, affected version, environment, and reproduction steps where relevant. Remove personal data and secrets from logs and screenshots.
+
+Security vulnerabilities should be reported privately as described in the [Security Policy](SECURITY.md).
